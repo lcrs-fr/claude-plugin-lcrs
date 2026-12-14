@@ -1,6 +1,6 @@
 ---
 name: link-health
-description: Check the health of lcrs.fr short links: destinations that no longer respond, links under review, links still being checked, expired or disabled links. Use when the user asks whether links still work, for example "est-ce que mes liens fonctionnent", "quels liens sont cassés", "vérifie les destinations de la campagne", "pourquoi ce lien ne redirige pas".
+description: Check the health of lcrs.fr short links (destinations that no longer respond, links under review, links still being checked, expired or disabled links). Use when the user asks whether links still work, for example "est-ce que mes liens fonctionnent", "quels liens sont cassés", "vérifie les destinations de la campagne", "pourquoi ce lien ne redirige pas".
 ---
 
 # Link health with lcrs.fr

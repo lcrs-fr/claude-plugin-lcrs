@@ -1,6 +1,6 @@
 ---
 name: link-performance
-description: Report how lcrs.fr short links perform, from their click statistics: clicks over a period, top countries, referrers and devices, comparisons between links, tags or campaigns. Use when the user asks about clicks or results, for example "combien de clics sur mon lien", "quels liens marchent le mieux ce mois-ci", "compare les canaux de la campagne", "d'où viennent les visites".
+description: Report how lcrs.fr short links perform, from their click statistics (clicks over a period, top countries, referrers and devices, comparisons between links, tags or campaigns). Use when the user asks about clicks or results, for example "combien de clics sur mon lien", "quels liens marchent le mieux ce mois-ci", "compare les canaux de la campagne", "d'où viennent les visites".
 ---
 
 # Link performance with lcrs.fr
