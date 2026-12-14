@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lcrs": {
+      "type": "http",
+      "url": "https://lcrs.fr/mcp"
+    }
+  }
+}

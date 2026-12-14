@@ -1,0 +1,16 @@
+{
+  "name": "lcrs",
+  "description": "The lcrs.fr plugin for Claude Code: short links, click statistics, link health and QR codes.",
+  "owner": {
+    "name": "lcrs.fr",
+    "email": "support@lcrs.fr",
+    "url": "https://lcrs.fr"
+  },
+  "plugins": [
+    {
+      "name": "lcrs",
+      "source": "./",
+      "description": "Create, search and manage lcrs.fr short links from Claude: campaign links with UTM parameters, click statistics, destination health checks and QR codes."
+    }
+  ]
+}

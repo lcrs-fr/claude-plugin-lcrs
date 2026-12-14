@@ -1,0 +1,22 @@
+{
+  "name": "lcrs",
+  "version": "1.0.0",
+  "description": "Create, search and manage lcrs.fr short links from Claude: campaign links with UTM parameters, click statistics, destination health checks and QR codes.",
+  "author": {
+    "name": "lcrs.fr",
+    "email": "support@lcrs.fr",
+    "url": "https://lcrs.fr"
+  },
+  "homepage": "https://lcrs.fr/integrations/claude",
+  "privacyPolicyUrl": "https://lcrs.fr/confidentialite",
+  "repository": "https://github.com/lcrs-fr/claude-plugin-lcrs",
+  "license": "MIT",
+  "keywords": [
+    "url-shortener",
+    "short-links",
+    "utm",
+    "qr-code",
+    "link-analytics",
+    "lcrs"
+  ]
+}
