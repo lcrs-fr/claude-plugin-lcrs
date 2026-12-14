@@ -20,6 +20,20 @@ QR codes.
   - `link-health`: links whose destination is down, links under review or still being checked;
   - `qr-codes`: QR codes in PNG or SVG, with the brand style when the plan allows it.
 
+## What the tools can do
+
+The read-only tools change nothing: they search and read links, read click statistics, get QR codes, list domains, tags and scheduled reports, and show the connection.
+
+The other tools act on the connected workspace. All of them except the export need a read and write connection:
+
+- Publish: `create_link` and `create_links` create short links, up to 100 at a time. A new short link is public at once: anyone who opens it is redirected to its destination.
+- Change: `update_link` changes a link's destination, title, tags, UTM parameters or expiry, and visitors go to the new destination right away. `update_report` changes a scheduled report, or pauses or resumes it.
+- Send email: `create_report` schedules a weekly or monthly email report with a PDF, sent to 1 to 10 recipients. A recipient outside the workspace first receives a single confirmation email and gets no report until they accept. `update_report` can add recipients the same way.
+- Delete: `delete_link` deletes a short link, which stops redirecting; its statistics are kept. `delete_report` deletes a scheduled report, and no further emails are sent.
+- Export: `create_link_export` prepares a file of the workspace's links, downloaded from the lcrs.fr dashboard. It also works with a read-only connection.
+
+The tools never take a payment or change a subscription, and never change access: they cannot add or remove members, create API keys or approve connections.
+
 ## Install
 
 In Claude Code, run:
@@ -78,6 +92,20 @@ des destinations et QR codes.
     comparaison entre liens ou tags ;
   - `link-health` : liens dont la destination ne répond plus, liens en examen ou en vérification ;
   - `qr-codes` : QR codes en PNG ou en SVG, au style de la marque si l'offre le permet.
+
+## Ce que les outils peuvent faire
+
+Les outils de lecture ne changent rien : ils recherchent et lisent les liens, lisent les statistiques de clics, obtiennent les QR codes, listent les domaines, les tags et les rapports programmés, et montrent la connexion.
+
+Les autres outils agissent sur le workspace connecté. Tous, sauf l'export, exigent une connexion en lecture et écriture :
+
+- Publier : `create_link` et `create_links` créent des liens courts, jusqu'à 100 d'un coup. Un nouveau lien court est public aussitôt : toute personne qui l'ouvre est redirigée vers sa destination.
+- Modifier : `update_link` change la destination, le titre, les tags, les paramètres UTM ou l'expiration d'un lien, et les visiteurs vont aussitôt vers la nouvelle destination. `update_report` change un rapport programmé, ou le met en pause et le reprend.
+- Envoyer des e-mails : `create_report` programme un rapport hebdomadaire ou mensuel par e-mail, avec un PDF, envoyé à 1 à 10 destinataires. Un destinataire extérieur au workspace reçoit d'abord un seul e-mail de confirmation et ne reçoit aucun rapport tant qu'il n'a pas accepté. `update_report` peut ajouter des destinataires de la même façon.
+- Supprimer : `delete_link` supprime un lien court, qui cesse de rediriger ; ses statistiques sont gardées. `delete_report` supprime un rapport programmé, et plus aucun e-mail n'est envoyé.
+- Exporter : `create_link_export` prépare un fichier des liens du workspace, à télécharger depuis le tableau de bord de lcrs.fr. Il marche aussi avec une connexion en lecture seule.
+
+Les outils ne prennent jamais de paiement et ne changent jamais d'abonnement, ni aucun accès : ils ne peuvent ni ajouter ni retirer de membre, ni créer de clé API, ni approuver de connexion.
 
 ## Installation
 

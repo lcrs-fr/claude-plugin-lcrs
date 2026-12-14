@@ -1,7 +1,7 @@
 {
   "name": "lcrs",
-  "version": "1.0.1",
-  "description": "Create, search and manage lcrs.fr short links from Claude: campaign links with UTM parameters, click statistics, destination health checks and QR codes.",
+  "version": "1.0.2",
+  "description": "Create, update and delete lcrs.fr short links from Claude, schedule email reports to chosen recipients, and read click statistics and QR codes.",
   "author": {
     "name": "lcrs.fr",
     "email": "support@lcrs.fr",

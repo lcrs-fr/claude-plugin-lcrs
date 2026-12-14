@@ -10,7 +10,7 @@
     {
       "name": "lcrs",
       "source": "./",
-      "description": "Create, search and manage lcrs.fr short links from Claude: campaign links with UTM parameters, click statistics, destination health checks and QR codes."
+      "description": "Create, update and delete lcrs.fr short links from Claude, schedule email reports to chosen recipients, and read click statistics and QR codes."
     }
   ]
 }
