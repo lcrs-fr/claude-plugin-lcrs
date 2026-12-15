@@ -1,6 +1,6 @@
 {
   "name": "lcrs",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Create, update and delete lcrs.fr short links from Claude, schedule email reports to chosen recipients, and read click statistics and QR codes.",
   "author": {
     "name": "lcrs.fr",

@@ -28,7 +28,7 @@ Find the links that do not take visitors where they should, and explain why.
 
 - Destination health comes from periodic checks; a page fixed a few minutes ago can still show
   `error` until the next check.
-- A link `under_review` cannot be re-enabled from Claude; point the user to the lcrs.fr dashboard.
+- A link `under_review` cannot be re-enabled from the conversation; point the user to the lcrs.fr dashboard.
 - Updating a destination resets its health to `pending` until the next check.
 - `update_link` and `delete_link` change live links: confirm with the user first, and never
   delete a link to "fix" it.
